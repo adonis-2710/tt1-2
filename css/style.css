@@ -1,0 +1,285 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top left, rgb(18, 74, 92), rgb(4, 12, 18) 45%, rgb(1, 6, 10) 100%);
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.title-name {
+    font-size: 35px;
+    font-weight: 700;
+    color: rgb(236, 248, 255);
+    letter-spacing: 1px;
+    text-shadow: 0 0 10px rgba(87, 220, 255, 0.45);
+}
+
+#form-login {
+    width: 23%;
+    min-width: 340px;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 3px solid rgba(163, 220, 241, 0.121);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45),
+                0 0 20px rgba(20, 163, 201, 0.2);
+    backdrop-filter: blur(14px);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    transition: 0.3s ease;
+}
+
+#form-login:hover {
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.55),
+                0 0 28px rgba(39, 205, 255, 0.35);
+    border: 3px solid rgba(128, 236, 255, 0.549);
+    outline: none;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.style-input {
+    padding: 11px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(116, 219, 255, 0.25);
+    background: rgba(255, 255, 255, 0.06);
+    color: rgb(240, 248, 252);
+    font-size: 15px;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+.style-input::placeholder {
+    color: rgba(226, 244, 249, 0.45);
+}
+
+.style-input:focus {
+    border: 1px solid rgb(73, 220, 255);
+    box-shadow: 0 0 12px rgba(73, 220, 255, 0.35);
+}
+
+.style-text {
+    font-size: 17px;
+    font-weight: 600;
+    color: rgb(214, 231, 236);
+}
+
+.green {
+    color: rgb(93, 226, 255);
+    transition: 0.25s ease;
+}
+
+.green:hover {
+    color: rgb(170, 246, 255);
+    text-shadow: 0 0 10px rgba(117, 234, 255, 0.8);
+}
+
+.btn-submit {
+    width: 100%;
+    border: none;
+    background: linear-gradient(90deg, rgb(8, 130, 160), rgb(0, 220, 255));
+    border-radius: 12px;
+    padding: 12px 0;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 18px rgba(0, 184, 230, 0.35);
+    transition: 0.25s ease;
+}
+
+.btn-submit:hover {
+    background: linear-gradient(90deg, rgb(43, 160, 193), rgb(1, 94, 131));
+}
+
+.text {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    color: rgb(214, 231, 236);
+    transition: 0.25s ease;
+}
+
+.text:hover {
+    color: rgb(163, 242, 255);
+    text-shadow: 0 0 8px rgba(120, 230, 255, 0.7);
+}
+
+.auth-footer-contain {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.auth-footer {
+    text-align: center;
+}
+
+/* Profile */
+.container-profile {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 45px;
+}
+
+.header {
+    width: 100%;
+    height: 80px;
+    border-bottom: 3px solid rgba(163, 220, 241, 0.121);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+
+.avt {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45),
+                0 0 20px rgba(20, 163, 201, 0.2);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avt-text {
+    font-family: "Black Ops One", system-ui;
+    font-size: 21px;
+    font-weight: 900;
+    color: rgb(0, 213, 246);
+}
+
+.button-logout a {
+    text-decoration: none;
+    color: rgb(0, 221, 255);
+}
+
+.button-logout {
+    width: auto;
+    border-radius: 10px;
+    border: 3px solid rgba(76, 207, 255, 0.508);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45),
+                0 0 20px rgba(20, 162, 201, 0.632);
+    padding: 8px 18px;
+    color: rgb(0, 221, 255);
+    background-color: rgba(3, 59, 62, 0.216);
+}
+
+#form-profile {
+    width: 60%;
+    min-width: 340px;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 3px solid rgba(163, 220, 241, 0.121);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45),
+                0 0 20px rgba(20, 163, 201, 0.2);
+    backdrop-filter: blur(14px);
+    display: flex;
+    gap: 35px;
+    transition: 0.3s ease;
+}
+
+#form-profile:hover {
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.55),
+                0 0 28px rgba(39, 205, 255, 0.35);
+    border: 3px solid rgba(128, 236, 255, 0.549);
+    outline: none;
+}
+
+.infor-persional {
+    width: 25%;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.avt-user {
+    width: 100%;
+    height: 120px;
+    border-radius: 5px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    font-weight: 900;
+    color: rgb(0, 213, 246);
+    text-shadow: 0 0 15px rgba(230, 251, 255, 0.429);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.55),
+                0 0 28px rgba(39, 205, 255, 0.35);
+    border: 3px solid rgba(128, 236, 255, 0.549);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avt-user-active {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(8, 175, 117);
+    text-shadow: 0 0 15px rgba(198, 244, 217, 0.429);
+}
+
+.infor-main {
+    flex: 1;
+    padding: 20px 30px;
+    border-left: 1px solid rgba(128, 236, 255, 0.549);
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.box-infor {
+    padding: 8px 16px;
+    border-left: 4px solid rgba(128, 236, 255, 0.549);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgba(1, 81, 88, 0.248);
+}
+
+.title-content {
+    font-family: "Black Ops One", system-ui;
+    font-size: 18px;
+    font-weight: 700;
+    color: rgb(0, 213, 246);
+}
+
+.text-content {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: rgba(224, 234, 236, 0.897);
+}
