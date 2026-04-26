@@ -9,6 +9,11 @@ body {
     background: radial-gradient(circle at top left, rgb(18, 74, 92), rgb(4, 12, 18) 45%, rgb(1, 6, 10) 100%);
 }
 
+a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
 .container {
     width: 100%;
     height: 100vh;
